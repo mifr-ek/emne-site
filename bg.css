@@ -1,0 +1,237 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.splash {
+    background-image: url(./images/bg-header.jpg);
+    background-size: cover;
+    background-position: 50% 85%;
+    padding: 180px 50px;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.308);
+    position: relative;
+}
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 100px;
+    text-align: center;
+    margin: 0 0 -30px;
+    color: white;
+    text-shadow: 0px 0px 10px black;
+    font-weight: lighter;
+}
+
+h2 {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 40px;
+    color: white;
+    font-weight: lighter;
+    text-align: center;
+    margin: 0px 0 5px 0;
+}
+
+
+.text-box {
+    background-color: rgba(0, 0, 0, 0.324);
+    width: 850px;
+    padding: 15px;
+    margin: auto;
+    margin-top: 40px;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.192);
+}
+
+.fill-picture {
+    margin: auto;
+    width: 600px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    border: white solid 2px;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.872);
+}
+
+img {
+    width: 100%;
+}
+
+.game-list ul {
+    list-style-type: disc;
+    font-family: "Inter", sans-serif;
+    font-size: 19px;
+    color: white;
+    line-height: 1.5;
+    text-align: start;
+    width: 800px;
+    flex-direction: column;
+    list-style-position: inside;
+    margin: auto;
+}
+
+.youtube-video {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+    margin-bottom: 110px;
+}
+
+iframe {
+    border: white solid 2px;
+}
+
+button:hover {
+    background-color: #a79d72;
+    color: white;
+    transition: 0.2s;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    margin-top: 75px;
+    margin-bottom: 110px;
+}
+
+iframe {
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.872);
+}
+
+footer {
+    font-family: "Inter", sans-serif;
+    color: black;
+    background-color: rgba(0, 0, 0, 0.402);
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footertext {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin: 0;
+    font-size: 15px;
+    text-align: center;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+
+@media screen and (max-width: 800px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .buttons {
+        width: unset;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2em;
+        margin: 45px;
+    }
+
+    .button {
+        font-size: 20px;
+      }
+
+    .splash {
+        background-size: cover;
+        height: 226px;
+        width: 100%;
+        padding: 0px;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: unset;
+    }
+
+    .topnav {
+        display: none;
+    }
+    .game-list li{
+        font-size: 15px;
+    }
+
+    p {
+        font-size: 17px;
+        width: unset;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .footertext {
+        padding: 0;
+        text-align: center;
+    }
+
+    .hamburger-button {
+        background-color: unset;
+        color: white;
+        padding: 0;
+        font-size: 40px;
+        font-weight: bolder;
+        box-shadow: unset;
+      }
+
+    .hamburger-button:hover {
+        background-color: unset;
+    }
+
+    h1 {
+        font-size: 50px;
+        padding: 0 0 11px 0;
+    }
+
+    h2 {
+        font-size: 21px;
+        padding: 0 2px 0 2px;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    .game-list ul {
+        text-align: start;
+        padding: 0;
+        width: unset;
+    }
+
+
+      h3 {
+        text-align: center;
+      }
+
+      .text-box {
+        width: 86%;
+        margin-top: 12px;
+      }
+
+      .text-box p {
+        font-size: 15px;
+        text-align: center;
+      }
+
+      .fill-picture{
+        width: calc(100% - 40px);
+        margin: auto;
+        margin-top: 30px;
+        margin-bottom: 30px;    
+      }
+
+      .youtube-video iframe {
+        width: calc(100% - 40px);
+        height: 200px;
+    }
+
+    .youtube-video {
+        margin-bottom: 35px;
+    }
+      }

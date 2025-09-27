@@ -1,0 +1,246 @@
+body {
+    margin: 0;
+    background-image: url(images/new-new-wallpaper);
+    background-attachment: fixed;
+    background-repeat: repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.topnav {
+    position: absolute;
+    top: 0;
+    background-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 60%, rgba(0, 0, 0, 0.7307715322457108) 84%);
+    width: 100%;
+    left: 0;
+}
+
+.topnav a {
+    font-family: "Bebas Neue", sans-serif;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 30px;
+    padding: 10px 5px 10px 5px;
+    margin-right: 20px;
+    transition: 0.2s;
+    text-shadow: 0px 0px 10px black;
+}
+
+.topnav a:hover {
+    color: #6ea16c;
+    transition: 0.2s;
+}
+
+.text-box {
+    background-color: rgba(0, 0, 0, 0.324);
+    width: 850px;
+    padding: 15px;
+    margin-top: 50px;
+    margin: auto;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.192);
+
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 100px;
+    text-align: center;
+    margin: 0 0 -30px;
+    color: white;
+    text-shadow: 0px 0px 10px black;
+    font-weight: lighter;
+}
+
+p {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    color: white;
+    line-height: 1.7;
+    text-align: justify;
+    margin: auto;
+    margin-bottom: 4px;
+    width: 800px;
+    text-shadow: 1px 1px 6px black;
+}
+
+.fill-picture {
+    margin: auto;
+    width: 600px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    border: white solid 2px;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.872);
+}
+
+img {
+    width: 100%;
+}
+
+.game-list ul {
+    list-style-type: disc;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    color: white;
+    line-height: 1.5;
+    text-align: start;
+    width: 800px;
+    flex-direction: column;
+    list-style-position: inside;
+    margin: auto;
+}
+
+.youtube-video {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+iframe {
+    border: white solid 2px;
+}
+
+button {
+    color: black;
+    background-color: #E9E3CD;
+    padding: 15px 40px 15px 40px;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 30px;
+    border-radius: 32px;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.872);
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #a79d72;
+    color: white;
+    transition: 0.2s;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 600px;
+    margin: auto;
+    margin-top: 110px;
+    margin-bottom: 110px;
+}
+
+.button_middle {
+    justify-content: center;
+}
+
+footer {
+    font-family: "Inter", sans-serif;
+    color: black;
+    background-color: rgba(0, 0, 0, 0.402);
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footertext {
+    flex-grow: 1;
+    flex-basis: 0;
+    text-align: center;
+    font-size: 15px;
+    margin: 0;
+}
+
+.footertext a {
+    text-decoration: none;
+    color: white;
+}
+
+.footertext a:hover {
+    text-decoration: underline;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+#hamburger-menu {
+    display: none;
+}
+
+@media screen and (max-width: 800px) {
+    .nav-links {
+        font-family: "Bebas Neue", sans-serif;
+        display: none;
+        color: white;
+        font-size: 24px;
+    }
+
+    #hamburger-menu {
+        position: absolute;
+        top: 0px;
+        left: 7px;
+        display: block;
+    }
+
+
+    .hamburger-button {
+        background-color: unset;
+        color: white;
+        padding: 0;
+        font-size: 40px;
+        font-weight: bolder;
+        box-shadow: none;
+        margin-bottom: -3px;
+        text-shadow: 0px 0px 10px black;
+    }
+
+    .hamburger-button:hover {
+        background-color: unset;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 15px;
+        color: white;
+        border-radius: 20px;
+        text-decoration: none;
+        border: white solid 2px;
+        background-color: #959781;
+        margin-left: -6px;
+        margin-top: -2px;
+    }
+
+    button {
+        font-size: 19px;
+    }
+
+    button:hover {
+        background-color: unset;
+    }
+
+    footer {
+        padding: 20px 0px 20px 0px;
+    }
+
+    footer a {
+        font-size: 14px;
+        padding: 8px;
+        line-height: 2.7;
+        text-shadow: none;
+    }
+
+    .footertext {
+        font-size: 14px;
+        text-shadow: none;
+    }
+}

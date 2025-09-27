@@ -1,0 +1,195 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.splash {
+  background-image: url(images/header1.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 145px 50px;
+  box-shadow: 0 0px 10px rgba(0, 0, 0, 0.308);
+  position: relative;
+}
+
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 150px;
+  text-align: center;
+  margin: 0 0 -30px;
+  color: white;
+  text-shadow: 0px 0px 10px black;
+
+}
+
+h2 {
+  font-family: "Josefin Sans", sans-serif;
+  color: white;
+  margin: 0;
+  font-weight: 350;
+  text-align: center;
+  font-size: 30px;
+  text-shadow: 0px 0px 10px black;
+}
+
+h3 {
+  font-family: "Gloria Hallelujah", cursive;
+  font-size: 40px;
+  color: white;
+  font-weight: lighter;
+  text-align: center;
+  margin: 40px 0 5px 0;
+  text-shadow: 0px 0px 10px black;
+}
+
+.info {
+  background-color: rgb(0 0 0 / 58%);
+  box-shadow: 0 0px 20px rgba(0, 0, 0, 0.192);
+  border: solid 1px black;
+  padding: 10px 20px 10px 20px;
+  width: 800px;
+  margin: auto;
+  position: relative;
+  margin-top: 35px;
+  transition: all 0.3s;
+}
+
+.info p {
+  height: 0px;
+  overflow: hidden;
+}
+
+.info h3 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.info.open p {
+  height: 100%;
+}
+
+.info .arrow {
+  transition: all 0.3s;
+}
+
+.info.open .arrow {
+  rotate: 180deg;
+}
+
+.arrow {
+  position: absolute;
+  right: 10px;
+}
+
+.info-container {
+  display: flex;
+  justify-content: center;
+  scroll-margin: 35vh;
+  margin: 30px 0;
+}
+
+.fold {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.fold {
+  font-family: "Inter", sans-serif;
+  margin-bottom: 10px;
+}
+
+
+.logo_pic {
+  width: 15%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  margin-top: 35px;
+  margin-bottom: 35px;
+}
+
+@media screen and (max-width: 800px) {
+
+  body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .buttons {
+    width: unset;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+    margin: 45px;
+  }
+
+  .button {
+    font-size: 20px;
+  }
+
+  .splash {
+    background-size: cover;
+    height: 226px;
+    width: 100%;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .topnav {
+    display: none;
+  }
+
+  p {
+    font-size: 16.5px;
+    width: unset;
+    padding: 0 20px 0 20px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .footertext {
+    padding: 0;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 75px;
+    padding: 0 0 11px 0;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    padding: 0px 0px 0px 0px;
+    margin: 5px;
+    font-size: 25px;
+}
+
+  .logo_pic {
+    width: 45%;
+  }
+
+  .info {
+    width: unset;
+  }
+
+  .fold {
+    font-size: 12px;
+  }
+
+  .info p {
+    text-align:left;
+    font-size: 14px;
+    }
+}

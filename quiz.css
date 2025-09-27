@@ -1,0 +1,101 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+.splash {
+    background-image: url(images/header1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 145px 50px;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.308);
+    position: relative;
+  }
+
+h1 {
+    margin: 105px 0 0px;
+}
+
+h2 {
+    font-family: "Josefin Sans", sans-serif;
+    color: white;
+    margin: auto;
+    font-weight: 350;
+    text-align: center;
+    font-size: 22px;
+    width: 1000px;
+    margin-bottom: 55px;
+    line-height: 1.5;
+}
+
+h3 {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 40px;
+    color: white;
+    font-weight: lighter;
+    text-align: center;
+    margin: 0px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+
+@media screen and (max-width: 800px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .buttons {
+        width: unset;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2em;
+        margin: 45px;
+    }
+
+    .button {
+        font-size: 20px;
+    }
+
+    .topnav {
+        display: none;
+    }
+
+    p {
+        font-size: 15px;
+        width: unset;
+        padding: 0 20px 0 20px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .footertext {
+        padding: 0;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 75px;
+        padding: 0 0 11px 0;
+        margin: 60px 0 0 0;
+        display: flex;
+    justify-content: center;
+    }
+
+    h2 {
+        text-align: justify;
+        font-size: 18px;
+        padding: 0px 13px 0px 13px;
+        margin-bottom: 20px;
+        width: unset;
+        display: flex;
+    justify-content: center;
+    }
+}
